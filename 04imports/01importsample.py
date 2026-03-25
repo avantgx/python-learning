@@ -15,4 +15,4 @@ from calculatorx import calc_multby26  #only specific function imported
 #from calculatorx import calc_multby26 as cmb. # is also possible
 print(calc_multby26(3))
 
-#from math import sqrt
+#from math import sqrt #another way of importing: imports specific functions only.
